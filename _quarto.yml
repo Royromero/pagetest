@@ -1,0 +1,26 @@
+project:
+  type: website
+
+website:
+  title: "Análisis de Algoritmos"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: Capitulo_1_Analisis_de_Algoritmos.ipynb
+        text: Capítulo 1
+      - href: Capitulo_3_Analisis_de_Algoritmos.ipynb
+        text: Capítulo 3
+      - href: Capitulo_4_Analisis_de_Algoritmos.ipynb
+        text: Capítulo 4
+      - href: Capitulos_5_Algoritmos_de_Algoritmos.ipynb
+        text: Capítulo 5
+      - href: Capitulo_6_Analisis_de_Algoritmos.ipynb
+        text: Capítulo 6
+
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
